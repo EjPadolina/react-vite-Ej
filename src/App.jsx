@@ -1,7 +1,8 @@
 import './App.css'
+import YouTubeClone from './assets/YouTubeClone';
 
 function App() {
-  return <>Eduard June Padolina</>;
+  return <YouTubeClone/>;
 }
 
-export default App
+export default App;
