@@ -43,44 +43,33 @@ const sidebarVideos = [
 export default function YouTubeClone() {
   return (
     <div className="min-h-screen bg-black text-white">
-      {/* Header */}
      <header className="flex items-center justify-between px-4 py-2 border-b border-neutral-800 bg-black text-white">
-  
-  {/* LEFT */}
   <div className="flex items-center gap-4">
-    {/* Hamburger Menu */}
     <button className="p-2 hover:bg-neutral-800 rounded-full text-lg">
       ☰
     </button>
-    {/* YouTube Logo */}
     <img
       src="public/YOUTUBE.png"
       alt="YouTube"
       className="h-6"
     />
   </div>
-  {/* CENTER (Search + Mic) */}
   <div className="flex items-center gap-2 w-1/2">
     <input
       type="text"
       placeholder="Search"
       className="flex-1 rounded-full bg-neutral-900 px-4 py-2 text-sm outline-none"
     />
-    {/* Mic */}
     <button className="p-2 bg-neutral-800 rounded-full hover:bg-neutral-700">
       🎤
     </button>
   </div>
-  {/* RIGHT (Settings + Profile) */}
   <div className="flex items-center gap-4">
-    {/* Settings */}
     <button className="p-2 hover:bg-neutral-800 rounded-full text-lg">
       ⚙️
     </button>
-    {/* Profile */}
     <div className="w-8 h-8 rounded-full bg-neutral-600" />
   </div>
-
 </header>
 
       {/* Main Layout */}
